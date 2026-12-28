@@ -8,9 +8,6 @@ minimumReleaseAgeExclude:
 
 overrides:
   sharp: 0.35.3
-  # vite 8.4.6 breaks the Nuxt 4.5.2 server build (unctx resolved as both external
-  # and bundled). Remove once a Nuxt or Vite release fixes it.
-  vite: 8.3.6
 
 # These packages' install scripts are not needed for this project's build, so
 # they stay unapproved (the same set pnpm 10 skipped by default).
