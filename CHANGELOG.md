@@ -1,6 +1,13 @@
 # Changelog
 
 
+## [1.4.1](https://github.com/genu/team-generator/compare/v1.4.0...v1.4.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** pin vite to 8.3.6 to restore the production build ([#443](https://github.com/genu/team-generator/issues/443)) ([c7bd7c9](https://github.com/genu/team-generator/commit/c7bd7c9d5cc532002d218e53ac67d84062cfc776))
+
 ## [1.4.0](https://github.com/genu/team-generator/compare/v1.3.0...v1.4.0) (2026-08-18)
 
 
